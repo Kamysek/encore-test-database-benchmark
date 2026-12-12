@@ -1,0 +1,4 @@
+.encore/
+*.test
+*.prof
+.DS_Store

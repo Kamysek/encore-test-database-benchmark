@@ -1,0 +1,6 @@
+{
+  "name": "svc5",
+  "lang": "go",
+  "type": "encore-api",
+  "package": "./cmd"
+}
